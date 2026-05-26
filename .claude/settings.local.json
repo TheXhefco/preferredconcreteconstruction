@@ -4,7 +4,18 @@
       "mcp__stitch__list_projects",
       "mcp__stitch__list_design_systems",
       "mcp__stitch__list_screens",
-      "mcp__stitch__get_project"
+      "mcp__stitch__get_project",
+      "PowerShell(cd \"C:\\\\Users\\\\Shefco\\\\Documents\\\\b2b-web\\\\preferred-concrete-construction\"; Get-Content \"src\\\\components\\\\home\\\\Hero.tsx\" | Select-Object -Skip 46 -First 8 | ForEach-Object { [System.Text.Encoding]::UTF8.GetBytes\\($_\\) -join ',' | Out-String; $_ })",
+      "Bash(npm run *)",
+      "Bash(Start-Sleep -Seconds 8)",
+      "Bash(Invoke-WebRequest -Uri \"http://localhost:3333\" -UseBasicParsing -TimeoutSec 5)",
+      "Bash(Select-Object -ExpandProperty StatusCode)",
+      "PowerShell(Start-Sleep -Seconds 5; try { \\(Invoke-WebRequest -Uri \"http://localhost:3333\" -UseBasicParsing -TimeoutSec 5\\).StatusCode } catch { $_.Exception.Message })",
+      "PowerShell(Start-Process -FilePath \"cmd.exe\" -ArgumentList \"/c\", \"cd /d `\"C:\\\\Users\\\\Shefco\\\\Documents\\\\b2b-web\\\\preferred-concrete-construction`\" && npm run dev -- --port 3333 > `\"$env:TEMP\\\\pcc-dev.log`\" 2>&1\" -WindowStyle Hidden; Start-Sleep -Seconds 12; try { \\(Invoke-WebRequest -Uri \"http://localhost:3333\" -UseBasicParsing -TimeoutSec 8\\).StatusCode } catch { $_.Exception.Message })",
+      "PowerShell(Get-Content *)",
+      "PowerShell(Get-Command *)",
+      "PowerShell(Test-Path *)",
+      "PowerShell(Copy-Item *)"
     ]
   }
 }
